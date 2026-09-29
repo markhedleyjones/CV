@@ -1,7 +1,7 @@
 # Curriculum vitae
 Please find my current [curriculum vitae](https://github.com/MarkHedleyJones/CV/raw/main/MarkHedleyJones-CV.pdf).
 
-It is writen in [LaTeX](https://www.latex-project.org/). Feel free to adapt my source files for yourself.
+It is written in [LaTeX](https://www.latex-project.org/). Feel free to adapt my source files for yourself.
 
 ## Compiling
 The LaTeX source is in [`.source/`](.source). Build the CV with **XeLaTeX** (it sets the document in the [Inter](https://rsms.me/inter/) typeface via `fontspec`):

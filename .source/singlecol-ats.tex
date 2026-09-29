@@ -1,6 +1,6 @@
 % V2 single-column - parser/ATS-safe twin of the sidebar design.
 % Single column, no multi-column boxes, no tables, no photo, real selectable text.
-% Build: xelatex v2-singlecol.tex
+% Build: xelatex singlecol-ats.tex (twice)
 \documentclass[10pt]{article}
 
 \usepackage[a4paper, top=1.7cm, bottom=1.6cm, left=2.1cm, right=2.1cm]{geometry}
@@ -8,6 +8,7 @@
 \usepackage{xcolor}
 \usepackage{enumitem}
 \usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Mark Hedley Jones - Curriculum Vitae},pdfauthor={Mark Hedley Jones}}
 \usepackage{microtype}
 \usepackage{ragged2e}
 
@@ -18,7 +19,7 @@
 \RaggedRight
 
 % ---- Fonts ----
-\defaultfontfeatures{Path = /usr/share/fonts/rsms-inter-fonts/, Extension = .ttf, Ligatures = TeX}
+\defaultfontfeatures{Path = /usr/share/fonts/rsms-inter-fonts/, Extension = .ttf, Ligatures = TeX, RawFeature = {-calt}}
 \setmainfont{Inter}[UprightFont = Inter-Regular, BoldFont = Inter-SemiBold, ItalicFont = Inter-Italic]
 \newfontfamily\interlight{Inter}[UprightFont = Inter-Light]
 \newfontfamily\intermed{Inter}[UprightFont = Inter-Medium]
@@ -66,16 +67,16 @@ Perception and mapping software for SEQSENSE's autonomous robots: SQ-2, a securi
 \role{Post-Doctoral Researcher {\interlight\textcolor{muted}{— autonomous navigation}}}{Robotics Plus Ltd. / University of Auckland}{Dec 2017 — Oct 2018}
 Navigation software for heavy-duty vehicles operating in outdoor orchard environments.
 \begin{itemize}
-  \item Integrated and tuned real-time SLAM, point-cloud processing and path-planning; selected and fused lidar, cameras, radar, IMU and GNSS.
+  \item Integrated and tuned real-time SLAM, point-cloud processing and path-planning; selected and fused lidar, cameras, IMU and GNSS.
   \item Personally accountable for the safety of people and infrastructure around the autonomous vehicle.
 \end{itemize}
 
 \vspace{0.9ex}
 \role{Post-Doctoral Researcher {\interlight\textcolor{muted}{— robotic hardware development}}}{Robotics Plus Ltd. / University of Waikato}{Mar 2015 — Dec 2017}
-Designed and built a heavy-duty outdoor vehicle, a fruit-harvesting robot and a pollination robot; led a team of post-graduate researchers.
+Designed and built the orchard vehicle, including component selection, fabrication, electrical assembly and ROS controls. Supported integration and testing of harvesting and pollination modules.
 \begin{itemize}
-  \item Built ROS systems for robotic arms, precision spraying and an electric vehicle; full hardware design, integration and testing.
-  \item Managed a 6–10 person research team across two universities, with budget and procurement authority.
+  \item Developed ROS vehicle controls and supported interfaces for robotic arms and precision spraying.
+  \item Responsible for platform procurement and budget; worked with specialists on engine coupling and welding.
 \end{itemize}
 
 \cvsection{Education}
@@ -88,7 +89,7 @@ Designed and built a heavy-duty outdoor vehicle, a fruit-harvesting robot and a 
 \cvsection{Skills}
 \skillline{Robotics \& Perception}{ROS, SLAM, 3D mapping, point clouds (PCL), object detection \& tracking, Gazebo, URDF}
 \skillline{Vision \& Machine Learning}{OpenCV, PyTorch, OpenVINO, camera/lidar calibration \& sensor fusion}
-\skillline{Software}{C/C++ (7~years), Python (7~years), Linux (10+~years), Docker, Git}
+\skillline{Software}{Python (10+ years), C/C++ (10+ years), Linux, Docker, Git}
 \skillline{Design \& Fabrication}{SolidWorks (6~years), CAD/CAM, CNC, PCB \& embedded, fail-safe architecture}
 
 \cvsection{Selected Publications}
@@ -97,7 +98,7 @@ Designed and built a heavy-duty outdoor vehicle, a fruit-harvesting robot and a 
   \item Jones, M. H., Scott, J. \textit{Scaling of Electrode–Electrolyte Interface Model Parameters in Phosphate Buffered Saline.} IEEE Transactions on Biomedical Circuits and Systems, 2014.
   \item Williams, H., et al. (incl. M. H. Jones). \textit{Improvements to and large-scale evaluation of a robotic kiwifruit harvester.} Journal of Field Robotics, 2019.
 \end{itemize}
-{\small\textcolor{muted}{Full list: \href{https://markhedleyjones.com/about}{markhedleyjones.com/about}}}
+{\small\textcolor{muted}{Full list: \href{https://markhedleyjones.com/publications/}{markhedleyjones.com/publications}}}
 
 \cvsection{Open Source}
 \skillline{dmenu-extended}{fast file/program launcher for Linux tiling window managers; plugin system.}

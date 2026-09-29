@@ -1,5 +1,5 @@
 % V2 - Sidebar. Tinted left panel (photo/contact/skills/education) + main column.
-% Build: xelatex v2-sidebar.tex
+% Build: xelatex sidebar.tex (twice)
 \documentclass[10pt]{article}
 
 \usepackage[a4paper, top=1.4cm, bottom=1.1cm, left=8.0cm, right=1.5cm]{geometry}
@@ -11,6 +11,7 @@
 \usepackage{eso-pic}
 \usepackage[absolute,overlay]{textpos}
 \usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Mark Hedley Jones - Curriculum Vitae},pdfauthor={Mark Hedley Jones}}
 \usepackage{microtype}
 \usepackage{ragged2e}
 
@@ -20,7 +21,7 @@
 \setlength{\emergencystretch}{3em}
 
 % ---- Fonts ----
-\defaultfontfeatures{Path = /usr/share/fonts/rsms-inter-fonts/, Extension = .ttf, Ligatures = TeX}
+\defaultfontfeatures{Path = /usr/share/fonts/rsms-inter-fonts/, Extension = .ttf, Ligatures = TeX, RawFeature = {-calt}}
 \setmainfont{Inter}[UprightFont = Inter-Regular, BoldFont = Inter-SemiBold, ItalicFont = Inter-Italic]
 \newfontfamily\interlight{Inter}[UprightFont = Inter-Light]
 \newfontfamily\intermed{Inter}[UprightFont = Inter-Medium]
@@ -75,7 +76,7 @@
   \sidesec{Skills}
   \skillgroup{Robotics \& Perception}{ROS, SLAM, 3D mapping, point clouds, object detection \& tracking}
   \skillgroup{Vision \& Machine Learning}{OpenCV, PyTorch, OpenVINO, sensor fusion}
-  {\intersemi\small Software}\hfill{\small\textcolor{muted}{10+~years}}\par\vspace{0.3ex}{\small\textcolor{panelink}{C/C++, Python, Linux, Docker}}\par\vspace{1.5ex}
+  \skillgroup{Software}{Python, C/C++: 10+ years each\\Linux, Docker}
   \skillgroup{Design \& Fabrication}{SolidWorks, CAD/CAM, CNC, PCB \& embedded}
 
   \sidesec{Education}
@@ -120,16 +121,16 @@ Perception and mapping software for SEQSENSE's autonomous robots: \textbf{SQ-2},
 \role{Post-Doctoral Researcher}{Dec 2017 — Oct 2018}{\textcolor{accent}{Robotics Plus / University of Auckland} \interlight\textcolor{muted}{— autonomous navigation}}
 Navigation software for heavy-duty vehicles in outdoor orchards.
 \begin{itemize}
-  \item Integrated and tuned real-time \textbf{SLAM}, point-cloud processing and path-planning; fused lidar, cameras, radar, IMU and GNSS.
+  \item Integrated and tuned real-time \textbf{SLAM}, point-cloud processing and path-planning; fused lidar, cameras, IMU and GNSS.
   \item Personally accountable for the safety of people and infrastructure around the autonomous vehicle.
 \end{itemize}
 
 \vspace{0.8ex}
 \role{Post-Doctoral Researcher}{Mar 2015 — Dec 2017}{\textcolor{accent}{Robotics Plus / University of Waikato} \interlight\textcolor{muted}{— robotic hardware development}}
-Designed and built a heavy-duty outdoor vehicle, a fruit-harvesting robot and a pollination robot; led the research team.
+Designed and built the orchard vehicle, from selecting and fabricating components to electrical assembly and ROS controls. Supported the integration and testing of harvesting and pollination modules.
 \begin{itemize}
-  \item Built \textbf{ROS} systems for robotic arms, precision spraying and an electric vehicle; full hardware design and integration.
-  \item Managed a 6–10 person team across two universities, with budget and procurement authority.
+  \item Developed \textbf{ROS} vehicle controls and supported interfaces for robotic arms and precision spraying.
+  \item Responsible for vehicle procurement and budget; worked with specialists on engine coupling and welding.
 \end{itemize}
 
 \mainsec{Selected Publications}
@@ -138,7 +139,7 @@ Designed and built a heavy-duty outdoor vehicle, a fruit-harvesting robot and a 
   \item \textbf{Jones, M.\,H.}, Scott, J. \textit{Scaling of Electrode–Electrolyte Interface Model Parameters in Phosphate Buffered Saline.} IEEE Trans. Biomedical Circuits \& Systems, 2014.
   \item Williams, H., et al. (incl.\ \textbf{Jones, M.\,H.}). \textit{Large-scale evaluation of a robotic kiwifruit harvester.} Journal of Field Robotics, 2019.
 \end{itemize}
-{\small\textcolor{muted}{Full list \textbullet\ \href{https://markhedleyjones.com/about}{markhedleyjones.com/about}}}
+{\small\textcolor{muted}{Full list \textbullet\ \href{https://markhedleyjones.com/publications/}{markhedleyjones.com/publications}}}
 
 \mainsec{Open Source \& Tools}
 {\textbf{Container-Magic}, \textbf{dmenu-extended}, \textbf{Blender PCD I/O} \textcolor{muted}{— reproducible containerised dev environments and Linux/3D utilities}. \textbf{Calibration checkerboard collection} \textcolor{muted}{— widely used across the robotics \& CV community}.}
