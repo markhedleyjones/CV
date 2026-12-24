@@ -41,6 +41,8 @@
 *.pdfsync
 
 ## Build tool directories for auxiliary files
+# LuaLaTeX Markdown cache
+/.source/_markdown_*/
 # latexrun
 latex.out/
 

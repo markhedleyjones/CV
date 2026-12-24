@@ -1,0 +1,45 @@
+% Edit MarkHedleyJones-CV.md, then run lualatex MarkHedleyJones-CV.tex twice.
+\documentclass[11pt]{article}
+\usepackage[a4paper,top=1.8cm,bottom=2cm,left=2cm,right=2cm,footskip=1cm]{geometry}
+\usepackage{fontspec}
+\setmainfont{Latin Modern Roman}[Ligatures=NoCommon]
+\usepackage[protrusion=false]{microtype}
+\usepackage{enumitem,xcolor,markdown}
+\definecolor{ink}{HTML}{1E2931}
+\definecolor{accent}{HTML}{1F5C63}
+\definecolor{rulegrey}{HTML}{B9CACA}
+\usepackage[colorlinks=true,urlcolor=accent,linkcolor=accent]{hyperref}
+% Omit LuaTeX's automatic metadata, including timestamps, software versions and file ID.
+\pdfvariable suppressoptionalinfo 1023\relax
+\hypersetup{pdftitle={Mark Hedley Jones - Curriculum vitae},pdfauthor={Mark Hedley Jones},pdfcreator={}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\setlist[itemize]{leftmargin=1.35em,label=\textcolor{accent}{\small\textbullet},
+  itemsep=3pt,topsep=0pt,partopsep=0pt,parsep=0pt}
+\setlist[enumerate]{leftmargin=1.55em,itemsep=6pt,topsep=2pt,parsep=0pt}
+\newcommand{\cvsection}[1]{\par\addvspace{8pt}{\large\bfseries\color{accent}#1}\par
+  \vspace{2pt}{\color{rulegrey}\hrule}\vspace{2pt}}
+\newcommand{\cvdate}[1]{\unskip\hfill{\normalfont\small #1}}
+\newcommand{\cvrole}[1]{\par\addvspace{6pt}{\bfseries
+  \let\markdownRendererEmphasis\cvdate #1}\par}
+\markdownSetup{
+  renderers = {
+    headingOne = {{\LARGE\bfseries #1}\par},
+    headingTwo = {\cvsection{#1}},
+    headingThree = {\cvrole{#1}},
+    headingFour = {\cvrole{#1}},
+    link = {\href{#3}{#1}},
+    thematicBreak = {\newpage},
+    ulBeginTight = {\begin{itemize}},
+    ulEndTight = {\end{itemize}},
+    olBeginTight = {\begin{enumerate}},
+    olEndTight = {\end{enumerate}}
+  }
+}
+\begin{document}
+\raggedright
+\hyphenpenalty=10000
+\exhyphenpenalty=10000
+\color{ink}
+\markdownInput{MarkHedleyJones-CV.md}
+\end{document}
